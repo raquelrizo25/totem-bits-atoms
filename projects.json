@@ -1,0 +1,421 @@
+{
+  "_info": "Contenido del tótem Bits & Atoms. Lo puede generar Yarigai automáticamente (scripts/sync-yarigai.mjs) o editarse a mano.",
+  "updated": "2026-12-02",
+  "projects": [
+    {
+      "id": "portadas-munich-marca-tu-x",
+      "title": {
+        "es": "Portadas Munich · Marca tu X",
+        "ca": "Portades Munich · Marca tu X",
+        "en": "Munich covers · Marca tu X"
+      },
+      "status": "wip",
+      "cat": {
+        "es": "Programación",
+        "ca": "Programació",
+        "en": "Programming"
+      },
+      "color": "#9b6dff",
+      "tags": [
+        "Programación",
+        "Diseño",
+        "Munich"
+      ],
+      "desc": {
+        "es": "Proyecto en desarrollo en Bits & Atoms: portadas de revista personalizadas para la campaña «Marca tu X» de Munich.",
+        "ca": "Projecte en desenvolupament a Bits & Atoms: portades de revista personalitzades per a la campanya «Marca tu X» de Munich.",
+        "en": "Project in progress at Bits & Atoms: personalised magazine covers for Munich's «Marca tu X» campaign."
+      },
+      "thumb": "media/programacion4.jpg",
+      "media": [
+        "media/programacion1.mp4",
+        "media/programacion2.jpg",
+        "media/programacion3.jpg",
+        "media/programacion4.jpg",
+        "media/programacion5.jpg"
+      ],
+      "stage": "Pruebas",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "automatizacion-de-plataforma",
+      "title": {
+        "es": "Automatización de plataforma",
+        "ca": "Automatización de plataforma",
+        "en": "Automatización de plataforma"
+      },
+      "status": "wip",
+      "cat": {
+        "es": "Robótica",
+        "ca": "Robòtica",
+        "en": "Robotics"
+      },
+      "color": "#ff7675",
+      "tags": [
+        "Robots",
+        "Sensores"
+      ],
+      "desc": {
+        "es": "Proyecto de robótica en desarrollo en Bits & Atoms.",
+        "ca": "Projecte de robòtica en desenvolupament a Bits & Atoms.",
+        "en": "Robotics project in progress at Bits & Atoms."
+      },
+      "thumb": "media/mesa_elevadora.png",
+      "media": [
+        "media/mesa_elevadora.png",
+        "media/robotica1.mp4",
+        "media/robotica2.mp4"
+      ],
+      "stage": "Pruebas",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "miniarcade-3d",
+      "title": {
+        "es": "MiniArcade 3D",
+        "ca": "MiniArcade 3D",
+        "en": "MiniArcade 3D"
+      },
+      "status": "wip",
+      "cat": {
+        "es": "Impresión 3D",
+        "ca": "Impressió 3D",
+        "en": "3D printing"
+      },
+      "color": "#0984e3",
+      "tags": [
+        "FabLab",
+        "Prototipado"
+      ],
+      "desc": {
+        "es": "Piezas impresas en 3D en el FabLab de Bits & Atoms, ahora en desarrollo.",
+        "ca": "Peces impreses en 3D al FabLab de Bits & Atoms, ara en desenvolupament.",
+        "en": "3D-printed parts from the Bits & Atoms FabLab, now in progress."
+      },
+      "thumb": "media/impresion3d2.jpg",
+      "media": [
+        "media/impresion3d1.mp4",
+        "media/miniarcade1.mp4",
+        "media/miniarcade2.mp4",
+        "media/impresion3d2.jpg"
+      ],
+      "stage": "Pruebas",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "videojuego-street-fighter",
+      "title": {
+        "es": "Videojuego Street Fighter",
+        "ca": "Videojuego Street Fighter",
+        "en": "Videojuego Street Fighter"
+      },
+      "status": "wip",
+      "cat": {
+        "es": "Videojuegos",
+        "ca": "Videojocs",
+        "en": "Video games"
+      },
+      "color": "#e1b12c",
+      "tags": [
+        "Programación",
+        "Arte",
+        "Narrativa"
+      ],
+      "desc": {
+        "es": "Videojuego en desarrollo en Bits & Atoms.",
+        "ca": "Videojoc en desenvolupament a Bits & Atoms.",
+        "en": "Video game in progress at Bits & Atoms."
+      },
+      "thumb": "media/streetfighter.jpg",
+      "media": [
+        "media/streetfighter.jpg",
+        "media/videojuego1.mp4",
+        "media/videojuego2.mp4",
+        "media/videojuego3.mp4"
+      ],
+      "stage": "Pruebas",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "programacion",
+      "title": {
+        "es": "Programación",
+        "ca": "Programació",
+        "en": "Programming"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Programación",
+        "ca": "Programació",
+        "en": "Programming"
+      },
+      "color": "#6c5ce7",
+      "tags": [
+        "Software",
+        "Apps",
+        "IoT"
+      ],
+      "desc": {
+        "es": "Desarrollo de software, aplicaciones y sistemas a través de código y pensamiento lógico.",
+        "ca": "Desenvolupament de programari, aplicacions i sistemes a través del codi i el pensament lògic.",
+        "en": "Software, app and system development through code and logical thinking."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/programacion/programacion1.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/programacion/programacion1.webp",
+        "https://www.institutoeuropeo.ai/Projects/programacion/IOT.webp",
+        "https://www.institutoeuropeo.ai/Projects/programacion/matProg.webp",
+        "https://www.institutoeuropeo.ai/Projects/programacion/TomPro.webp",
+        "https://www.institutoeuropeo.ai/Projects/programacion/JordiPro.webp",
+        "https://www.institutoeuropeo.ai/Projects/programacion/Mano.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "sistemas-roboticos-autonomos",
+      "title": {
+        "es": "Sistemas robóticos autónomos",
+        "ca": "Sistemes robòtics autònoms",
+        "en": "Autonomous robotic systems"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Robótica",
+        "ca": "Robòtica",
+        "en": "Robotics"
+      },
+      "color": "#e17055",
+      "tags": [
+        "Robots",
+        "Sensores",
+        "Automatización"
+      ],
+      "desc": {
+        "es": "Creación de robots y sistemas inteligentes que combinan hardware, programación y automatización: brazos robóticos, sensores y plataformas móviles.",
+        "ca": "Creació de robots i sistemes intel·ligents que combinen maquinari, programació i automatització: braços robòtics, sensors i plataformes mòbils.",
+        "en": "Building robots and smart systems that combine hardware, programming and automation: robotic arms, sensors and mobile platforms."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/Robotica/Robot.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/Robotica/perroRobot.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Robotica/robotDance.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Robotica/camisetaRobot.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Robotica/brazos.webp",
+        "https://www.institutoeuropeo.ai/Projects/Robotica/brazo.webp",
+        "https://www.institutoeuropeo.ai/Projects/Robotica/perroRBT.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "accesorio-para-microfono",
+      "title": {
+        "es": "Accesorio para micrófono",
+        "ca": "Accesorio para micrófono",
+        "en": "Accesorio para micrófono"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Impresión 3D",
+        "ca": "Impressió 3D",
+        "en": "3D printing"
+      },
+      "color": "#74b9ff",
+      "tags": [
+        "FabLab",
+        "Prototipado",
+        "Diseño"
+      ],
+      "desc": {
+        "es": "Diseño y fabricación de objetos físicos a partir de modelos digitales mediante impresión 3D.",
+        "ca": "Disseny i fabricació d'objectes físics a partir de models digitals mitjançant impressió 3D.",
+        "en": "Design and manufacture of physical objects from digital models using 3D printing."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/Impresion3D/hanna%20migflag.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/Impresion3D/enDirecto.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Impresion3D/hanna3D.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Impresion3D/impresion3d.webp",
+        "https://www.institutoeuropeo.ai/Projects/Impresion3D/hanna%20migflag.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "jurassic-park-interactivo",
+      "title": {
+        "es": "Jurassic Park interactivo",
+        "ca": "Jurassic Park interactivo",
+        "en": "Jurassic Park interactivo"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Videojuegos",
+        "ca": "Videojocs",
+        "en": "Video games"
+      },
+      "color": "#fdcb6e",
+      "tags": [
+        "Programación",
+        "Arte",
+        "Narrativa"
+      ],
+      "desc": {
+        "es": "Diseño y desarrollo de videojuegos interactivos combinando programación, arte y narrativa.",
+        "ca": "Disseny i desenvolupament de videojocs interactius combinant programació, art i narrativa.",
+        "en": "Design and development of interactive video games combining programming, art and storytelling."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/img/jeep.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/Vjuegos/VideoGameJeep.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Vjuegos/videoExpli.MP4",
+        "https://www.institutoeuropeo.ai/Projects/Vjuegos/Backjeep.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "realidad-virtual",
+      "title": {
+        "es": "Realidad virtual",
+        "ca": "Realitat virtual",
+        "en": "Virtual reality"
+      },
+      "status": "done",
+      "cat": {
+        "es": "RV",
+        "ca": "RV",
+        "en": "VR"
+      },
+      "color": "#00cec9",
+      "tags": [
+        "Inmersivo",
+        "Interacción"
+      ],
+      "desc": {
+        "es": "Experiencias inmersivas en realidad virtual que exploran nuevas formas de interacción digital.",
+        "ca": "Experiències immersives en realitat virtual que exploren noves formes d'interacció digital.",
+        "en": "Immersive virtual reality experiences exploring new forms of digital interaction."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/RV/ImgRV.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/RV/Video_gafasRv.mp4",
+        "https://www.institutoeuropeo.ai/Projects/RV/ImgRV.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "podcast",
+      "title": {
+        "es": "Podcast",
+        "ca": "Podcast",
+        "en": "Podcast"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Audiovisual",
+        "ca": "Audiovisual",
+        "en": "Audiovisual"
+      },
+      "color": "#fd79a8",
+      "tags": [
+        "Podcast",
+        "YouTube"
+      ],
+      "desc": {
+        "es": "Conversaciones y contenido sonoro para compartir ideas, proyectos y aprendizaje. Más episodios en el canal de YouTube de Bits & Atoms.",
+        "ca": "Converses i contingut sonor per compartir idees, projectes i aprenentatge. Més episodis al canal de YouTube de Bits & Atoms.",
+        "en": "Conversations and audio content to share ideas, projects and learning. More episodes on the Bits & Atoms YouTube channel."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/podcast/podcast1.webp",
+      "media": [
+        "yt:_Fa6OJ_CoUQ",
+        "yt:ZZ4M4r3-CvQ",
+        "yt:aFGzTiHh0Ho",
+        "https://www.institutoeuropeo.ai/Projects/podcast/podcast3.webp",
+        "https://www.institutoeuropeo.ai/Projects/podcast/podcastElena.webp",
+        "https://www.institutoeuropeo.ai/Projects/podcast/pddcast.webp",
+        "https://www.institutoeuropeo.ai/Projects/podcast/podcastAg.webp",
+        "https://www.institutoeuropeo.ai/Projects/podcast/pdcs.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    },
+    {
+      "id": "realizacion",
+      "title": {
+        "es": "Realización",
+        "ca": "Realització",
+        "en": "Video production"
+      },
+      "status": "done",
+      "cat": {
+        "es": "Audiovisual",
+        "ca": "Audiovisual",
+        "en": "Audiovisual"
+      },
+      "color": "#a29bfe",
+      "tags": [
+        "Grabación",
+        "Edición",
+        "Producción"
+      ],
+      "desc": {
+        "es": "Producción audiovisual de proyectos tecnológicos, desde la grabación hasta la edición final.",
+        "ca": "Producció audiovisual de projectes tecnològics, des de la gravació fins a l'edició final.",
+        "en": "Audiovisual production of tech projects, from filming to the final edit."
+      },
+      "thumb": "https://www.institutoeuropeo.ai/Projects/Realizacion/podcast2.webp",
+      "media": [
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/realizacionVideoPol.mp4",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/realizacion.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/realizacion1.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/PodcastBA.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali1.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali2.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali3.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali4.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali5.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali6.webp",
+        "https://www.institutoeuropeo.ai/Projects/Realizacion/reali7.webp"
+      ],
+      "stage": "Terminado",
+      "progress": null,
+      "tech": [],
+      "team": [],
+      "yarigai_id": null
+    }
+  ]
+}
